@@ -1,3 +1,5 @@
+> Source: https://arc.lib.montana.edu/ivan-doig/objects/2602-B053-F07.pdf   
+
 
 • Analog Transmission Formats
   - AP AM 144 LPM
