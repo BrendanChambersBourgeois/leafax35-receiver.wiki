@@ -1,4 +1,4 @@
-SPECIFICATIONS
+
 • Analog Transmission Formats
   - AP AM 144 LPM
   - CCITT AM, FM 60 and 120 LPM
